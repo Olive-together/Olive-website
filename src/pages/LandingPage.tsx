@@ -182,22 +182,6 @@ export function LandingPage() {
                   Create Account
                 </Link>
               </div>
-              <div className="flex items-center gap-6 mt-10">
-                <div>
-                  <span className="font-poppins font-bold text-2xl text-olive-900">50K+</span>
-                  <p className="text-xs text-olive-500">Active members</p>
-                </div>
-                <div className="w-px h-8 bg-olive-200" />
-                <div>
-                  <span className="font-poppins font-bold text-2xl text-olive-900">2K+</span>
-                  <p className="text-xs text-olive-500">Activities monthly</p>
-                </div>
-                <div className="w-px h-8 bg-olive-200" />
-                <div>
-                  <span className="font-poppins font-bold text-2xl text-olive-900">120+</span>
-                  <p className="text-xs text-olive-500">Cities</p>
-                </div>
-              </div>
             </div>
 
             {/* Hero illustration area - abstract visual */}
